@@ -66,6 +66,10 @@ administrator
 
 SQL Injection occurs when an application treats untrusted user input as part of an SQL command.
 
+
+<img width="1366" height="720" alt="Screenshot 2026-12-17 164118" src="https://github.com/user-attachments/assets/e5f7cea6-d31d-43f9-97b8-e84c2f99d0fa" />
+
+
 **Remember:** Single quote → Check input handling → SQL comment → Test authentication bypass.
 
 
